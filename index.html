@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GigPulse - Connect Musicians with Venues</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Bar Ticker -->
+    <div class="top-ticker">
+        <div class="ticker-content">
+            <span class="ticker-label">Recent Gig:</span>
+            <span class="ticker-text" id="tickerText">The Jazz Trio @ Cafe Noir - May 12</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="fas fa-music brand-icon"></i>
+                    <span class="brand-text">GigPulse</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link musician-link" href="#musicians">For Musicians</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link venue-link" href="#venues">For Venues</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Find Your Next Gig, or Your Next Act.</h1>
+                    <p class="hero-subtitle">Connect talented musicians with amazing venues. Whether you're an artist looking for gigs or a venue seeking great talent, GigPulse makes it happen.</p>
+                    <div class="hero-buttons">
+                        <a href="#musicians" class="btn btn-primary musician-btn">Join as Artist</a>
+                        <a href="#venues" class="btn btn-primary venue-btn">Join as Venue</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Live band performing at packed venue" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <ul class="nav nav-tabs justify-content-center" id="howItWorksTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active musician-tab" id="musicians-tab" data-bs-toggle="tab" data-bs-target="#musicians" type="button" role="tab">
+                        <i class="fas fa-music"></i> For Musicians
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link venue-tab" id="venues-tab" data-bs-toggle="tab" data-bs-target="#venues" type="button" role="tab">
+                        <i class="fas fa-map-marker-alt"></i> For Venues
+                    </button>
+                </li>
+            </ul>
+            <div class="tab-content" id="howItWorksTabContent">
+                <div class="tab-pane fade show active" id="musicians" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h3>Create Profile</h3>
+                                <p>Showcase your talent with photos, videos, and audio samples. Let venues hear what you can do.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h3>Get Booked</h3>
+                                <p>Browse available gigs, apply to opportunities that match your style, and get booked by venues.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h3>Get Paid</h3>
+                                <p>Secure payments through our platform. Focus on your music while we handle the business side.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="venues" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h3>Post a Gig</h3>
+                                <p>Create detailed gig listings with requirements, budget, and venue details to attract the right artists.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h3>Review Artists</h3>
+                                <p>Browse artist profiles, listen to samples, and review portfolios to find the perfect match.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h3>Book & Enjoy</h3>
+                                <p>Book your chosen artist, manage the event details, and enjoy amazing live music at your venue.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Artists/Venues Section -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Artists & Venues</h2>
+            <div class="gallery-container">
+                <div class="gallery-track" id="galleryTrack">
+                    <div class="gallery-item">
+                        <div class="profile-card musician-card">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Jazz Musician">
+                            <h4>Marcus Johnson</h4>
+                            <p>Jazz Saxophonist</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="profile-card venue-card">
+                            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Music Venue">
+                            <h4>The Blue Note</h4>
+                            <p>Intimate Jazz Club</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="profile-card musician-card">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Rock Band">
+                            <h4>Electric Dreams</h4>
+                            <p>Rock Band</p>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="profile-card venue-card">
+                            <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Concert Hall">
+                            <h4>Grand Theater</h4>
+                            <p>Concert Hall</p>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="gallery-btn prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="gallery-btn next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What People Are Saying</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"GigPulse helped me find regular gigs at amazing venues. The platform is easy to use and the payment system is seamless."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah">
+                            <div>
+                                <h5>Sarah Chen</h5>
+                                <span>Pianist</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>"We've discovered incredible talent through GigPulse. The quality of artists and the booking process is outstanding."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Mike">
+                            <div>
+                                <h5>Mike Rodriguez</h5>
+                                <span>Venue Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple, Transparent Pricing</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="pricing-card musician-pricing">
+                        <h3><i class="fas fa-music"></i> For Musicians</h3>
+                        <div class="price">5%</div>
+                        <p class="price-description">per successful booking</p>
+                        <ul class="pricing-features">
+                            <li>Create unlimited profiles</li>
+                            <li>Browse all available gigs</li>
+                            <li>Secure payment processing</li>
+                            <li>24/7 customer support</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary musician-btn">Get Started</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="pricing-card venue-pricing">
+                        <h3><i class="fas fa-map-marker-alt"></i> For Venues</h3>
+                        <div class="price">$29<span>/month</span></div>
+                        <p class="price-description">unlimited bookings</p>
+                        <ul class="pricing-features">
+                            <li>Post unlimited gigs</li>
+                            <li>Access to all artists</li>
+                            <li>Advanced booking tools</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary venue-btn">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>GigPulse</h5>
+                    <p>Connecting musicians with venues worldwide. Your next gig or next act is just a click away.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6>For Musicians</h6>
+                    <ul>
+                        <li><a href="#">How it Works</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>For Venues</h6>
+                    <ul>
+                        <li><a href="#">How it Works</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Support</h6>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Company</h6>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GigPulse. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
